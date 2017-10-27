@@ -1,0 +1,2 @@
+- This page should explain the continious delivery chain we have setup and how we build the system.
+- Manual build process also?
