@@ -21,9 +21,9 @@
 ---
 
 ## End User Documentation
-- How to Register
-- How to post a Thread
-- How to post a Comment
-- How to upvote a Thread or Comment
-- How to recover you password
-- How to change your password
+- [[How to Register]]
+- [[How to post a Thread]]
+- [[How to post a Comment]]
+- [[How to upvote]]
+- [[How to recover you password]]
+- [[How to change your password]]
