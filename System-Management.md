@@ -1,5 +1,4 @@
-# System management
-in this page it should document how to acces, start, restart, install and more.
+In this page it should document how to acces, start, restart, install and more.
 
 ## Accessing the systems
 - 1
