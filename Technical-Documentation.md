@@ -1,6 +1,6 @@
 # Welcome!
 
-This api runs on 165.227.151.217:9191
+This is the go website api which runs on 165.227.151.217:9191
 
 This api will accepts the following calls:
 
