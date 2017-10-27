@@ -20,7 +20,7 @@
 
 ---
 
-## End User Documentation
+## User Guides
 - [[How to Register]]
 - [[How to post a Thread]]
 - [[How to post a Comment]]
