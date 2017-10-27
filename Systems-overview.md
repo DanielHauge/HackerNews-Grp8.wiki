@@ -1,2 +1,1 @@
-# Systems Overview
 in this page there should be how the systems works in generel. Basic stuff as what the system is used for and how it works. Basic architecture and explainations on the systems core functionality.
