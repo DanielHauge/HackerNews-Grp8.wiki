@@ -1,11 +1,11 @@
 # [[Home]]
 
 ## Operations Documentation
-- Systems overview
-- System management (Access, Starting, Restarting, Installing)
-- Monitoring
-- Understanding the system (Links to Development Documentation, Dataflow within your system)
-- Build process
+- [[Systems Overview]]
+- [[Systems Management]] 
+- [[Monitoring]]
+- [[Understanding the System]] 
+- [[Build process]]
 
 ---
 
