@@ -25,5 +25,5 @@
 - [[How to post a Thread]]
 - [[How to post a Comment]]
 - [[How to upvote]]
-- [[How to recover you password]]
+- [[How to recover your password]]
 - [[How to change your password]]
