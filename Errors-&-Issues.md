@@ -1,1 +1,0 @@
-This section is for what to do when stuff goes wrong, Who to contact, what to do. Troubleshooting steps and more.
