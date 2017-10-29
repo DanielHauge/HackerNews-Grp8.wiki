@@ -4,7 +4,20 @@ Welcome to Group 8's Hacker News Clone systems wiki!
 This is wiki will serve as documentation for the system. It contains user guides, operations documentation and development documentation. On the right hand side, there's navigation to specific documentation sections.
 
 ### Where's should i look?
-
+If you are an operator, the Operations Documentation is the relevant section for you. Here is a brief breakdown of what's in the different documentations:
+#### Operators
+- Systems overview
+>- Basic stuff as what the system is used for and how it works. Basic architecture and explainations on the systems core functionality.
+- Systems Management
+>- how to acces, start, restart, install and more, for the system. (Note, some of these require you to have received access permissions in forms of keys/passwords)
+- Monitoring
+>- This provides a description of how to monitor the system and how to react when specific statuses appears.
+- Understanding of the system
+>- This will provide an overview and references to development documentation, to further the understanding of the system. This section is espicially for you who wants to configure a system like this, but with different settings and configurations. Or for you who wants to explore the depths of the system to maybe try fix an issue yourself. (Note, these might require understanding of how to develop software)
+- Build process
+>- This will provide a systematic approach to how to build and deploy the system. 
+- Errors and Issues
+>- This section is for what to do when things goes wrong. Who to contact if the scope of the error or issues is to big, what to do. Troubleshooting steps and more
 
 ### Contact Information & Credits
 - Emmely Lundberg
