@@ -7,16 +7,16 @@ if you have any issues that can't be resolved through the use of this, contact t
 before you report a bug please take a short moment to reflect on the issue as it's possible it's on your end.
 1. are you able to reproduce the bug
 2. check if all systems are operational
-A. ping each individual ip to see if the servers are running.
+3. ping each individual ip to see if the servers are running.
 138.68.103.94 is the bugzilla server
 46.101.103.163 is the sql database
 138.197.186.82 is the rabbitmq server
 165.227.151.217 is the Hackernews main server
-3. test html functions by using [Postman](https://www.getpostman.com/)
-A. try all documented function calls
-4. check if someone else have submitted similar bug
-A. if so please add further documentation to that bug report to increase it's chances of being squashed
-5. if all else fail, submit the bug and try to describe it the best you can
+4. test html functions by using [Postman](https://www.getpostman.com/)
+5. try all documented function calls
+6. check if someone else have submitted similar bug
+7. if so please add further documentation to that bug report to increase it's chances of being squashed
+8. if all else fail, submit the bug and try to describe it the best you can
 
 ## Create User
 to create a user navigate to the main page and select new account
