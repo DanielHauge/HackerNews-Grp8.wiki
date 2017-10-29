@@ -83,8 +83,8 @@ f2a54abef957        danielhauge/dbinsert           "/bin/sh -c 'mono ..."   31 m
 62ea11aff9d2        danielhauge/hnwebsite:latest   "nginx -g 'daemon ..."   About an hour ago   Up About an hour    0.0.0.0:8080->80/tcp     quizzical_einstein
 4b5bdc743548        danielhauge/gowebapi:latest    "/bin/sh -c 'go ru..."   About an hour ago   Up About an hour    0.0.0.0:9191->9191/tcp   gifted_noether
 94cc376ace7a        danielhauge/goapi:latest       "/bin/sh -c 'go ru..."   About an hour ago   Up About an hour    0.0.0.0:8787->8787/tcp   sad_panini
-5b873178c1b9        danielhauge/loanapi:latest     "/bin/sh -c 'go ru..."   4 days ago          Up 4 days           0.0.0.0:8989->8989/tcp   focused_babbage
 ```
+**Note that other containers might be running aswell, but these 4 with these patterns are the ones to look for if they are running.**
 
 ## Starting up the system
 If the system is down, or component are down
