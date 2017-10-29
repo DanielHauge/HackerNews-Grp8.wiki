@@ -3,6 +3,8 @@ Welcome to Group 8's Hacker News Clone systems wiki!
 ### Introduction
 This is wiki will serve as documentation for the system. It contains user guides, operations documentation and development documentation. On the right hand side, there's navigation to specific documentation sections.
 
+-----
+
 ### Where's should i look?
 If you are an operator, the Operations Documentation is the relevant section for you. Here is a brief breakdown of what's in the different documentations:
 #### Operators
@@ -17,7 +19,18 @@ If you are an operator, the Operations Documentation is the relevant section for
 - Build process
 >- This will provide a systematic approach to how to build and deploy the system. 
 - Errors and Issues
->- This section is for what to do when things goes wrong. Who to contact if the scope of the error or issues is to big, what to do. Troubleshooting steps and more
+>- This section is for what to do when things goes wrong. Who to contact if the scope of the error or issues is to big, and troubleshooting steps to do before filling an issue.
+
+---
+
+#### User Guides
+
+
+---
+
+#### Developers Documentation
+- list of all Development Documentations
+
 
 ### Contact Information & Credits
 - Emmely Lundberg
