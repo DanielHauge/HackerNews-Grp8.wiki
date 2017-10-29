@@ -40,6 +40,52 @@ If you want to access RabbitMQ from the browser, Open a browser of your choice. 
 - Username: Use the username which was provided. Crendentials#?
 - Password: Use the password which was provided. Crendentials#?
 
+## Checking the system status
+To check the status of one of the subsystem you can do the following:
+##### MySQL database
+- Acces the Database server with ssh.
+- Type in the following:
+```
+mysqladmin -u root -p status
+```
+The output for up and running should be something like this:
+```
+Uptime: 480288  Threads: 16  Questions: 77795  Slow queries: 0  Opens: 1253  Flu                                                            sh tables: 1  Open tables: 226  Queries per second avg: 0.161
+```
+##### RabbitMQ
+- Acces the RabbitMQ server with ssh.
+Type in the following
+```
+rabbitctml status
+```
+The output for up and running should be a long json blob with different informations about the rabbitmq server
+it should say something like this: (Only beginning part of it)
+```
+Status of node rabbit@RabbitMQ
+[{pid,2883},
+ {running_applications,
+     [{rabbitmq_management,"RabbitMQ Management Console","3.6.12"},
+      {rabbitmq_web_dispatch,"RabbitMQ Web Dispatcher","3.6.12"},
+      {amqp_client,"RabbitMQ AMQP Client","3.6.12"},
+... and so on! ...
+```
+
+##### HackerNews subsystems
+- Acces the Hackernews server with ssh.
+- Type in the following
+```
+Docker ps
+```
+For up and running it should say something like this:
+```
+CONTAINER ID        IMAGE                          COMMAND                  CREATED             STATUS              PORTS                    NAMES
+f2a54abef957        danielhauge/dbinsert           "/bin/sh -c 'mono ..."   31 minutes ago      Up 31 minutes                                frosty_thompson
+62ea11aff9d2        danielhauge/hnwebsite:latest   "nginx -g 'daemon ..."   About an hour ago   Up About an hour    0.0.0.0:8080->80/tcp     quizzical_einstein
+4b5bdc743548        danielhauge/gowebapi:latest    "/bin/sh -c 'go ru..."   About an hour ago   Up About an hour    0.0.0.0:9191->9191/tcp   gifted_noether
+94cc376ace7a        danielhauge/goapi:latest       "/bin/sh -c 'go ru..."   About an hour ago   Up About an hour    0.0.0.0:8787->8787/tcp   sad_panini
+5b873178c1b9        danielhauge/loanapi:latest     "/bin/sh -c 'go ru..."   4 days ago          Up 4 days           0.0.0.0:8989->8989/tcp   focused_babbage
+```
+
 ## Starting up the system
 If the system is down, or component are down
 - Do this:
