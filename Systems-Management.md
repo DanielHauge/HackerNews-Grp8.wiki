@@ -10,7 +10,6 @@ open up a terminal that support SSH of your choice. (We use git bash for windows
 ```
 ssh root@165.227.151.217
 ```
-N
 
 ##### Access the MySQL Database Server
 open up a terminal that support SSH of your choice. (We use git bash for windows). Type in the following:
