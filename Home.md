@@ -24,7 +24,19 @@ If you are an operator, the Operations Documentation is the relevant section for
 ---
 
 #### User Guides
-
+If you are a user, these articles will be helping you on how to use the system.
+- How to Register
+>- This article showcases how to Register and start using the website.
+- How to post a Thread
+>- This article showcases how to post a thread on the website
+- How to post a Comment
+>- This article showcases how to post a comment on the website
+- How to upvote
+>- This article showcases how to upvote a thread or comment on the website.
+- How to recover your password
+>- This article showcases how to recover you password when you have forgotten or lost it.
+- How to change your password
+>- This article showcases how you can change you password on the website.
 
 ---
 
