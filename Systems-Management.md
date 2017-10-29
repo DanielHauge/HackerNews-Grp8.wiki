@@ -40,11 +40,31 @@ If you want to access RabbitMQ from the browser, Open a browser of your choice. 
 - Username: Use the username which was provided. Crendentials#?
 - Password: Use the password which was provided. Crendentials#?
 
+---
+
 ## Checking the system status
 To check the status of one of the subsystem you can do the following:
 ##### MySQL database
 - Acces the Database server with ssh.
 - Type in the following:
+```
+systemctl status mysql.service
+```
+The output for up and running should be something like this:
+```
+ mysql.service - MySQL Community Server
+   Loaded: loaded (/lib/systemd/system/mysql.service; enabled; vendor preset: enabled)
+   Active: active (running) since Tue 2017-10-24 06:05:37 UTC; 5 days ago
+  Process: 10390 ExecStartPost=/usr/share/mysql/mysql-systemd-start post (code=exited, status=0/SUCCESS)
+  Process: 10377 ExecStartPre=/usr/share/mysql/mysql-systemd-start pre (code=exited, status=0/SUCCESS)
+ Main PID: 10389 (mysqld)
+    Tasks: 43
+   Memory: 349.5M
+      CPU: 34min 59.727s
+   CGroup: /system.slice/mysql.service
+           └─10389 /usr/sbin/mysqld
+```
+You can then check if everything is up and running within the database by typing in as folowing:
 ```
 mysqladmin -u root -p status
 ```
@@ -52,6 +72,7 @@ The output for up and running should be something like this:
 ```
 Uptime: 480288  Threads: 16  Questions: 77795  Slow queries: 0  Opens: 1253  Flu                                                            sh tables: 1  Open tables: 226  Queries per second avg: 0.161
 ```
+
 ##### RabbitMQ
 - Acces the RabbitMQ server with ssh.
 Type in the following
@@ -86,9 +107,50 @@ f2a54abef957        danielhauge/dbinsert           "/bin/sh -c 'mono ..."   31 m
 ```
 **Note that other containers might be running aswell, but these 4 with these patterns are the ones to look for if they are running.**
 
+---
+
 ## Starting up the system
-If the system is down, or component are down
-- Do this:
+If the system is down, or a single subsystem is down, you can manualy start up the system. (it is recommended to check the status before doing this)
+##### MySQL database
+- Access the database server by ssh.
+- Type in the following:
+```
+systemctl start mysql.service
+```
+
+##### RabbitMQ
+- Access the RabbitMQ server by ssh.
+- Type in the following:
+```
+rabbitmqctl start_app
+```
+
+##### HackerNews Subsystems
+- Access the Hackernews server by ssh.
+You can start individual subsystems with the deploy script, it will additionally pull the latest version of the subsystem. By the following command:
+```
+./deploy2.sh latest danielhauge <Imagename> <Ports>
+```
+Here put in the name of the dockerimage and ports, the names and ports should be as below:
+- DB Inserter Slave (**This specific container is recommended to not run with the deploy script.**)
+>- Name: dbinsert
+>- Ports: Doesn't matter, as long it doesn't conflict with any other ports.
+- Hacker News Website
+>- Name: hnwebsite
+>- Ports: 8080:80
+- Go Web API
+>- Name: gowebapi
+>- Ports: 9191:9191
+- Go Core API
+>- Name: goapi
+>- Ports: 8787:8787
+
+You can additionally start up a container with the following example:
+```
+docker run --rm -d -ti -p 8787:8787 danielhauge/goapi:latest
+```
+
+---
 
 ## Restart
 If you want to restart the system for some reason
