@@ -14,7 +14,8 @@ The systems functionalities can be compressed into 8 basic functionalities which
 
 ### Basic Achitechture
 The systems basic achitecture is as shown below:
-![](https://github.com/DanielHauge/HackerNews-Grp8/blob/master/Documentation/Componentdiagram2.png)
+- Note: This could look a lot different depending on setup. (You could put more Websites, web api's, DB inserter slaves up)
+![](https://github.com/DanielHauge/HackerNews-Grp8/blob/master/Documentation/Systemoverview.png)
 
 ### Basic Explanation of subsystems
 See Understanding the System for a further understanding of the system and it's subsystems.
