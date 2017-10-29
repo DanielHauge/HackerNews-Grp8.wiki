@@ -1,10 +1,10 @@
 Welcome to Group 8's Hacker News Clone systems wiki!
 
 ### Introduction
-- Introduction to the system
+This is wiki will serve as documentation for the system. It contains user guides, operations documentation and development documentation. On the right hand side, there's navigation to specific documentation sections.
 
 ### Where's should i look?
-- Where should i look
+
 
 ### Contact Information & Credits
 - Emmely Lundberg
