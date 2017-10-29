@@ -6,7 +6,7 @@
 - [[Monitoring]]
 - [[Understanding the System]] 
 - [[Build process]]
-- [[Errors &amp; Issues]]
+- [[Errors and Issues]]
 
 ---
 
