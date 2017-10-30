@@ -29,7 +29,7 @@
 ## Development Documentation
 * [[Web API]] Calls documentation
 * [[Core API]] Calls documentation
-* [[Angular Web Application, ins and outs]]
+* [[Angular Web Application]]
 ---
 
 
