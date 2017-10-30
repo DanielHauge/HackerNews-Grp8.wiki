@@ -30,6 +30,7 @@
 * [[Web API]] Calls documentation
 * [[Core API]] Calls documentation
 * [[Angular Web Application]]
+* [[DB Inserter Slave]]
 ---
 
 
