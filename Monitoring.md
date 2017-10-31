@@ -2,7 +2,7 @@
 this section will explain how to properly access the servers, and also how to monitor each service on said servers, so that problems can be correctly identified if needs be.
 
 ## Keys
-In the handover process it's expected that you have received the keys so that your able to access the servers, in the event that this is not the case contact any of the project owners either personally or through the use of emails like cph-kf96@cphbusiness.dk
+In the handover process it's expected that you have received the keys so that your able to access the servers, in the event that this is not the case contact any of the project owners either personally or through the use of emails like hngroup8@gmail.com
 
 ## Servers
 there are several servers currently running, they are as follows.
