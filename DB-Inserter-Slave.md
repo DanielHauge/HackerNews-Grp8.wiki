@@ -14,5 +14,5 @@ If the Message is a story, it will look into the database and compare the userna
 if the Message was a Comment instead, it would handle it similar although it's main difference is a full rundown if the message is a comment to a story or to a comment.  
 **ReceiveUser**  
 This function is very Identical to the other, although it doesn't need to check up on users as this is already done in the API layer, but it's separated from the other function as it doesn't receive a json like messages but a different message structure.  
-**InsertMessage**
+**InsertMessage**  
 This function simply takes in a sql query structured string from the other functions, and then connects to the database and attempts to execute the query.
