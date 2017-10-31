@@ -1,7 +1,7 @@
 ## Error report tools
 We use Bugzilla for our bug reports
 http://138.68.103.94/bugzilla/
-if you have any issues that can't be resolved through the use of this, contact the bugzilla admin using the follwing mail "cph-kf96@cphbusiness.dk"
+if you have any issues that can't be resolved through the use of this, contact the bugzilla admin using the following mail "cph-kf96@cphbusiness.dk"
 
 ## before submitting a bug
 before you report a bug please take a short moment to reflect on the issue as it's possible it's on your end.
