@@ -45,7 +45,7 @@ To build the Go Core API do the following:
 - Type in the following: 
 - ```docker build -t <dockerhub-username>/gowebapi:latest .``` (we are using the Dockerfile which is present in the projectfolder)
 - ```docker login -u <dockerhub-username> -p <dockerhub-password>```
-- ```docker push <dockerhub-username>/gowebapi:latest
+- ```docker push <dockerhub-username>/gowebapi:latest```
 - ```docker logout```
 Now we have build a docker container which can run the Go Web API. To easily start this container see [[Systems Management]].
 
@@ -57,6 +57,6 @@ To build the Go Core API do the following:
 - Type in the following: 
 - ```docker build -t <dockerhub-username>/dbinsert:latest .``` (we are using the Dockerfile which is present in the projectfolder)
 - ```docker login -u <dockerhub-username> -p <dockerhub-password>```
-- ```docker push <dockerhub-username>/dbinsert:latest
+- ```docker push <dockerhub-username>/dbinsert:latest```
 - ```docker logout```
 Now we have build a docker container which can run the DB Inserter Slave. To easily start this container see [[Systems Management]].
