@@ -199,7 +199,65 @@ docker rm <nameofdocker> Example: frosty_thompson
 ```
 - To start that specific container up again see Starting the system for Hacker News containers.
 
+---
 
 ## Install
-If you want to install the system on other machines
-- Do this: (For all components: Docker Containers, DB, RabbitMQ and website and more.
+If you want to install the system on other machines. We will need to have 3 servers.
+- One server for the database
+- One for the RabbitMQ server
+- One for the Hackernews components.
+Note: You can essentially have all systems on one server, but is not advised. (Database and RabbitMQ wouldn't be that risky)
+
+##### Database Server
+Installing MySQL on a server depends on what kind of server it is. We have used ubuntu 16.04. In the case you want to install it on a ubuntu 16.04 you can follow the article here: 
+- [MySQL Install Tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-16-04)
+- [Add users](https://www.digitalocean.com/community/tutorials/how-to-create-a-new-user-and-grant-permissions-in-mysql)
+- [Tutorial: Working with MySQL](https://www.digitalocean.com/community/tutorials/a-basic-mysql-tutorial)
+We have used MySQL Workbench mostly for working with the database. [MySQL Workbench](https://www.mysql.com/products/workbench/)
+- Now add the tables as seen in [[Database Tables]] in development documentation.
+
+##### RabbitMQ
+Installing RabbitMQ on a server depends on what kind of server it is. We have used ubuntu 16.04. In the case you want to install it on a ubuntu 16.04 you can follow the article here: 
+- [Installing RabbitMQ](https://www.digitalocean.com/community/tutorials/how-to-install-and-manage-rabbitmq) or [Installing RabbitMQ Alternativ Link](https://www.rabbitmq.com/install-debian.html)
+- You don't have to, but if you want to manage rabbitmq from browser see this [article](https://www.rabbitmq.com/management.html)
+
+##### Hacker News Subsystems
+Installing docker on a server depends on what kind of server it is. We have used ubuntu 16.04. In the case you want to install it on a ubuntu 16.04 you can follow the article here: 
+- [Installing Docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04)
+- You can also ssh into the machine and run the following commands:
+```
+sudo apt-get update
+sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
+echo "deb https://apt.dockerproject.org/repo ubuntu-xenial main" | sudo tee /etc/apt/sources.list.d/docker.list
+sudo apt-get update
+apt-cache policy docker-engine
+sudo apt-get install -y docker-engine		
+sudo curl -o /usr/local/bin/docker-compose -L "https://github.com/docker/compose/releases/download/1.15.0/docker-compose-$(uname -s)-$(uname -m)"
+sudo chmod +x /usr/local/bin/docker-compose
+
+sudo usermod -aG docker $(whoami)
+```
+- Then you can start the systems (See Starting the system) Example: ```docker run --rm -d -ti -p 8787:8787 danielhauge/goapi:latest```
+- If you want to use deployscript, you can run the following command.
+```
+wget -N https://raw.githubusercontent.com/DanielHauge/HackerNews-Grp8/master/Production/GoAPIWeb/deploy2.sh
+chmod u+x deploy2.sh
+```
+- Or run the following
+```
+touch deploy2.sh
+nano deploy2.sh
+```
+Then put this inside: 
+```
+#!/bin/bash
+
+BUILD_NUMBER=$1
+DOCKER_ID=$2
+DOCKER_IMAGE=$3
+DOCKER_PORTS=$4
+docker stop `docker ps -a | grep ${DOCKER_ID}/${DOCKER_IMAGE} | awk '{print substr ($0, 0, 12)}'`
+docker rm `docker ps -a | grep ${DOCKER_ID}/${DOCKER_IMAGE} | awk '{print substr ($0, 0, 12)}'`
+docker pull ${DOCKER_ID}/${DOCKER_IMAGE}:${BUILD_NUMBER}
+docker run -d -ti -p ${DOCKER_PORTS} ${DOCKER_ID}/${DOCKER_IMAGE}:${BUILD_NUMBER}
+```
