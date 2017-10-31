@@ -1,0 +1,1 @@
+![](https://github.com/DanielHauge/CPHBusiness_Papers/blob/master/images/usecasediagram.png)
