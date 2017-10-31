@@ -8,7 +8,8 @@ In the handover process it's expected that you have received the keys so that yo
 there are several servers currently running, they are as follows.
 ### API Server:
 IP: http://165.227.151.217  
-Port for Core API: 8989  
+Port for Core API: 8787  
+Port for Web API: 8989  
 Port for Website: 8080  
 We recommend testing the Core API using [Postman](https://www.getpostman.com/) as it allows you to do any http calls you would like to test, testing the website is easier as any web browser we've tested works with that, for any deeper use a terminal of your choice, and ssh into the ubuntu server, [needs further text]  
 ### RabbitMQ Server:
