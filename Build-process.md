@@ -17,6 +17,7 @@ Additional prerequsite is that the latest version of Node.js is installed. in ad
 To build the application manually with terminal:
 - Open termnial of your choice (that can use node.js and npm env paths)
 - Navigate to the applicationfolder with package.json and src folder.
+- Rename the folder: Config_copy to Config
 - run the following command: ```npm install``` - You might need to run this as administrator (sudo)
 - run the following command: ```npm run build``` - You might need to run this as administrator (sudo)
 Now, these 2 commands have done the following: Installed all dependencies that the application needs, and build the website to be ready for deploying. We will now use the Dockerfile in the project to build a dockerimage.
@@ -60,3 +61,6 @@ To build the Go Core API do the following:
 - ```docker push <dockerhub-username>/dbinsert:latest```
 - ```docker logout```
 Now we have build a docker container which can run the DB Inserter Slave. To easily start this container see [[Systems Management]].
+
+## Jenkins setup
+We have setup jenkins to do all this work automaticly, when we make changes to master branch on github project. We additonally deploy it automaticly on fixed servers. See [[Systems Management]] on how we roll out new versions/Containers by restarting the subsystems with the deployscript. 
