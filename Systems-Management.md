@@ -39,7 +39,7 @@ ssh root@138.197.186.82
 If you want to access RabbitMQ from the browser, Open a browser of your choice. go to: [http://138.197.186.82:15672/](http://138.197.186.82:15672)
 - Username: Use the username which was provided. Crendentials#?
 - Password: Use the password which was provided. Crendentials#?
-
+The current channels the systems are actively using is "HNPost" and "HNUser"
 ---
 
 ## Checking the system status
