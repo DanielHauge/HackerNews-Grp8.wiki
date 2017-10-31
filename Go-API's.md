@@ -8,8 +8,8 @@ For this documentation, it will mainly be about the Go web api, since it is the 
 Here is a short explaination of what the go files does in the application.
 - Data.go
 >- This is a simple file to store structs (data models). These structs can be used throughtout the application.
-- GmailMailAPI.go
->- This is a handler that holds a method for sending emails (more specific sending password to users emailadress)
+- GmailMailAPI.go. 
+>- This is a handler that holds a method for sending emails (more specific sending password to users emailadress). Used by Handlers.go
 - Handlers.go
 >- This is a handler that holds all the methods which will be called when the api is getting called.
 - Logger.go
@@ -17,9 +17,9 @@ Here is a short explaination of what the go files does in the application.
 - Main.go
 >- This is the main method which is the start point when starting up the api. This Declares a router, database connection, rabbitmq connection and ques and starts the server to listen on port 9191.
 - MySQLHandler.go
->- This is a handler that holds all the methods for getting and updating stuff in the database
+>- This is a handler that holds all the methods for getting and updating stuff in the database. Used by Handlers.go
 - RabbitManager.go
->- This is a handler that holds all the methods for sending messages to rabbitmq server
+>- This is a handler that holds all the methods for sending messages to rabbitmq server. Used by Handlers.go
 - Router.go
 >- This is a handler that holds a method which can create a router from the Handlers.go, logger.go, routes.go and will return a mux router to be used in a http.listenAndServe method in main.go
 - Routes.go
