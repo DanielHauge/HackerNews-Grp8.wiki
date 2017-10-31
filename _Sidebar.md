@@ -26,6 +26,13 @@
 * [[Core API]] Calls documentation
 * [[Angular Web Application]]
 * [[DB Inserter Slave]]
+* [[Database Tables]]
+* [[Static References]]
+* [[Go API's]]
+* [[Sequence Diagrams, Dataflows]]
+* [[Jenkins setup]]
+* [[Use cases]]
+* [[Required use-case diagram]]
 ---
 
 
