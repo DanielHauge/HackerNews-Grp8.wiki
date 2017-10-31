@@ -26,4 +26,7 @@ Here is a short explaination of what the go files does in the application.
 >- This is a collection of routes which connect the specific route (/post) to a specific method from the handler.
 
 Here is an overview:
-![][https://github.com/DanielHauge/HackerNews-Grp8/blob/master/Documentation/GoOverview.png]
+
+![](https://github.com/DanielHauge/HackerNews-Grp8/blob/master/Documentation/GoOverview.png)
+
+The methods in the Handlers are then using methods from MySQLHandler, RabbitManager, GmailMailAPI and Data to get the methods done. the Routes.go controll which methods from the handler should be run depending on the route (/post). The router.go takes the routes and uses it to create the mux router which the main.go then uses to run the api.
