@@ -95,7 +95,7 @@ Status of node rabbit@RabbitMQ
 - Acces the Hackernews server with ssh.
 - Type in the following
 ```
-Docker ps
+docker ps
 ```
 For up and running it should say something like this:
 ```
