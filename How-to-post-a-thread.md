@@ -2,7 +2,7 @@
 This Section will explain how you submit threads to the system using the web interface  
 
 ## Requirements
-You have to be logged into the system before you can login, see How to login for details on this.  
+You have to be logged into the system before you can login, see [How to login](https://github.com/DanielHauge/HackerNews-Grp8/wiki/How-to-Login) for details on this.  
 
 ## Guide
 first navigate to the front page while logged in, then click the submit button shown here.  
