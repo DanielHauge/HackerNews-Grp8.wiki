@@ -4,8 +4,13 @@ the following images will be referenced in this page many times, as it gives a o
 ![](https://github.com/DanielHauge/HackerNews-Grp8/blob/master/Documentation/Systemoverview.png)
 
 ## The Frontend
-the frontend of the system is the 2 APIs and the web system, these allows for interaction between the user and backend system, the reason for two different APIs is to reduce the load on the simulated user APIs, since we expect the simulator program that's used to simulate regular user interaction, will probably stress the system extensively, so to achieve optimal performance we developed the API in golang as it's a light language.
-likewise it was mandatory to split the project up in more components, and separating the web frontend allowed for even lighter components, as we don't need duplicate functions in the API that handles the simulated users.
+the frontend of the system is the web browser, it allows for interaction between the user and backend system, it's made in Angular to allow a user friendly GUI, and also allows us to further develop it on features as we go along.
+
+## The Backend
+the Backend of the system is the two APIs and the DB Slave Inserter, these allows for interaction between the user and backend system, although the Core API is directly accessed from outside forces, we argue that since the interaction with the core API happens through a simulator program we can call these the frontend to the core API.
+The reason for two different APIs is to reduce the load on the Core API, since we expect the simulator program that's used to simulate regular user interaction, will probably stress the system extensively, so to achieve optimal performance we developed the API in golang as it's a light language.
+likewise it was mandatory to split the project up in more components, and separating the web API allowed for even lighter components, as we don't need duplicate functions in the API that handles the simulated users.
+To reduce the load even further and also ensure messages getting saved, even if the database is down as this was a requirement, we implemented a Message broker using RabbitMQ "see The message broker section", and implemented a database inserter component, that attempts to insert the messages into the database as fast as possible, this frees up the APIs and allows them to handle all requests from the frontend without having to process these request directly in the mean time.
 
 ## The message broker
 One of the product requirements where ensuring no messages would get lost, to do this we implemented a separate system that would be excluded from the main server, this reduces the odds of system failure on that end.
