@@ -12,6 +12,7 @@
 
 ## User Guides
 - [[How to Register]]
+- [[How to Login]]
 - [[How to post a Thread]]
 - [[How to post a Comment]]
 - [[How to upvote]]
