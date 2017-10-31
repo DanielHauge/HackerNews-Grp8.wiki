@@ -1,6 +1,3 @@
-## Link Minimal Viable Prototype
-[Link to website](http://165.227.151.217:8080/)
-
 ## A Brief Description of the Continues Delivery Technology
 
 #### Overview of the Setup
