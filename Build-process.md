@@ -34,7 +34,7 @@ To build the Go Core API do the following:
 - Type in the following: 
 - ```docker build -t <dockerhub-username>/goapi:latest .``` (we are using the Dockerfile which is present in the projectfolder)
 - ```docker login -u <dockerhub-username> -p <dockerhub-password>```
-- ```docker push <dockerhub-username>/goapi:latest
+- ```docker push <dockerhub-username>/goapi:latest```
 - ```docker logout```
 Now we have build a docker container which can run the Go Core API. To easily start this container see [[Systems Management]].
 
