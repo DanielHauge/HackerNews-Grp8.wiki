@@ -153,8 +153,52 @@ docker run --rm -d -ti -p 8787:8787 danielhauge/goapi:latest
 ---
 
 ## Restart
-If you want to restart the system for some reason
-- Do this:
+If you want to restart the system for some reason you can do the following:
+##### MySQL database
+- Access the database server by ssh.
+- Type in the following:
+```
+systemctl restart mysql.service
+```
+
+##### RabbitMQ
+- Access the RabbitMQ server by ssh.
+- Type in the following:
+```
+rabbitmqctl stop_app
+rabbitmqctl start_app
+```
+
+##### HackerNews Subsystems
+- Access the Hackernews server by ssh.
+You can restart individual subsystems with the deploy script, it will additionally pull the latest version of the subsystem. Just like starting, By the following command:
+```
+./deploy2.sh latest danielhauge <Imagename> <Ports>
+```
+Here put in the name of the dockerimage and ports, the names and ports should be as below:
+- DB Inserter Slave (**This specific container is recommended to not run with the deploy script.**)
+>- Name: dbinsert
+>- Ports: Doesn't matter, as long it doesn't conflict with any other ports.
+- Hacker News Website
+>- Name: hnwebsite
+>- Ports: 8080:80
+- Go Web API
+>- Name: gowebapi
+>- Ports: 9191:9191
+- Go Core API
+>- Name: goapi
+>- Ports: 8787:8787
+
+You can also manually stop and start by doing the following:
+- Find the name of the specific container which you want to restart see Checking the system status for Hacker News Containers.
+- Type in the following:
+```
+docker ps
+docker stop <nameofdocker> Example: frosty_thompson
+docker rm <nameofdocker> Example: frosty_thompson
+```
+- To start that specific container up again see Starting the system for Hacker News containers.
+
 
 ## Install
 If you want to install the system on other machines
