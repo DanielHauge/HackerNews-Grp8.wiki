@@ -206,7 +206,9 @@ If you want to install the system on other machines. We will need to have 3 serv
 - One server for the database
 - One for the RabbitMQ server
 - One for the Hackernews components.
-Note: You can essentially have all systems on one server, but is not advised. (Database and RabbitMQ wouldn't be that risky)
+
+Note: You can essentially have all systems on one server, but is not advised. (Database and RabbitMQ wouldn't be that risky).
+
 **__IMPORTANT!!!__**: If you want to install the system on another machine, it is recommended to look into [[Static References]]. Since there is a few references in the code that needs to be changed for it to work on different servers with different IP's and passwords.
 
 ##### Database Server
