@@ -24,3 +24,6 @@ Here is a short explaination of what the go files does in the application.
 >- This is a handler that holds a method which can create a router from the Handlers.go, logger.go, routes.go and will return a mux router to be used in a http.listenAndServe method in main.go
 - Routes.go
 >- This is a collection of routes which connect the specific route (/post) to a specific method from the handler.
+
+Here is an overview:
+![][https://github.com/DanielHauge/HackerNews-Grp8/blob/master/Documentation/GoOverview.png]
