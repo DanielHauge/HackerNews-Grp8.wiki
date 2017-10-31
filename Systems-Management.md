@@ -1,7 +1,7 @@
 __**Note: Many examples here has been made with the assumption the reader has permissions to access the pre-setup system, and that the reader has received necessary passwords and keys.**__
 
 ## Accessing the systems
-This section is for accessing the pre-setup system, if you've setup a system on your own server, the accessing to that might be different.
+This section is for accessing the pre-setup system, if you've setup the system on your own server, the accessing to that might be different.
 
 If you have not yet added the provided key to your system and don't know how to do it, please follow our guide: [[Add RSA Key to your SSH-Agent]] 
 
