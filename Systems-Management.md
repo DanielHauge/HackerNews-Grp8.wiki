@@ -26,8 +26,8 @@ If you prefer to access the Database another way, you can. (we are using MySQL W
 Simply create a connection with the following:
 - Hostname: 46.101.103.163
 - Port: 3306
-- Username: Use the username which was provided. Crendentials#?
-- Password: Use the password which was provided. Crendeitials#?
+- Username: Use the username which was provided.
+- Password: Use the password which was provided.
 
 
 ##### Access the RabbitMQ Server,
@@ -37,8 +37,8 @@ ssh root@138.197.186.82
 ```
 
 If you want to access RabbitMQ from the browser, Open a browser of your choice. go to: [http://138.197.186.82:15672/](http://138.197.186.82:15672)
-- Username: Use the username which was provided. Crendentials#?
-- Password: Use the password which was provided. Crendentials#?
+- Username: Use the username which was provided.
+- Password: Use the password which was provided.
 The current channels the systems are actively using is "HNPost" and "HNUser"
 ---
 
