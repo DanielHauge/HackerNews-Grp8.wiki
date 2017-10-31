@@ -3,7 +3,7 @@ __**Note: Many examples here has been made with the assumption the reader has pe
 ## Accessing the systems
 This section is for accessing the pre-setup system, if you've setup a system on your own server, the accessing to that might be different.
 
-If you have not yet added the provided key to your system, please follow this guide: LINK HERE TO GUIDE ON HOW TO ADD KEY.
+If you have not yet added the provided key to your system and don't know how to do it, please follow our guide: [[Add RSA Key to your SSH-Agent]] 
 
 ##### Access the Hacker News Server
 open up a terminal that support SSH of your choice. (We use git bash for windows). Type in the following:
