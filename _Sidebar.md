@@ -21,12 +21,6 @@
 
 ---
 
-
-## Administrators Documentation
-- ?
-
----
-
 ## Development Documentation
 * [[Web API]] Calls documentation
 * [[Core API]] Calls documentation
