@@ -28,7 +28,7 @@ Web pack will start up the application on localhost:8080
 Open your preferred browser to see the result.
 
 
-### Bundle the application for development
+### Bundle the application for deployment
 
 - Node.js is required
 
