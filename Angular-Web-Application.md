@@ -82,7 +82,7 @@ The components are divided up into four areas:
 
 #### Quick overview
 **Angular/src/app/header**
-- ``header.component``. Implements the menu.
+- Implements the menu.
 
 **login**
 - Responsible for all features handle user
