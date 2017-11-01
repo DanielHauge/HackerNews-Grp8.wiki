@@ -81,7 +81,8 @@ The components are divided up into four areas:
 
 
 #### Quick overview
-**Angular/src/app/header**
+
+**header**
 - Implements the menu.
 
 **login**
@@ -102,8 +103,6 @@ The components are divided up into four areas:
 
 **Angular/src/app/header**
 - the header area. Implements the menu.
-**Angular/src/app/footer**
-- the footer area but left empty in the current state of the application
 
 **Angular/src/app/login**
 - ``login.component`` Responsible for all features handling user login and register user. Handled in the same component with different forms.
