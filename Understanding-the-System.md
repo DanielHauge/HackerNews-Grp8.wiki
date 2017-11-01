@@ -1,5 +1,5 @@
 # General overview of the product
-the following images will be referenced in this page many times, as it gives a overview of the overall structure of the product
+the following images will be referenced in this page many times, as it gives a overview of the overall structure of the product. If you want to know more, check out the pages on section "Development documentation"
 
 ![](https://github.com/DanielHauge/HackerNews-Grp8/blob/master/Documentation/Systemoverview.png)
 
