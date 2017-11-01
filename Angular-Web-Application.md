@@ -81,35 +81,34 @@ The components are divided up into four areas:
 
 
 #### In more details
-**header**
+**Angular/src/app/header**
 - ``header.component``. Implements the menu.
 
-**footer**
+**Angular/src/app/footer**
 - ``footer.component``. The footer area but left empty in the current state of the application
-**login**
+**Angular/src/app/login**
 - Responsible for all features handle user
 - Login user
 - Register user
 - Recover password
 - Update user information
-**threads**
+**Angular/src/app/threads**
 - Responsible for all features regarding threads
 - Display list of threads
 - View thread
 - Comment on thread
 - Submit thread
 
-**header**
+**Angular/src/app/header**
 - the header area. Implements the menu.
-**footer**
+**Angular/src/app/footer**
 - the footer area but left empty in the current state of the application
-**login**
+**Angular/src/app/login**
 - ``login.component`` Responsible for all features handling user login and register user. Handled in the same component with different forms.
 - ``user-reset-password.component`` Responsible for features handling user to recover password
 - ``user-update.component``  Responsible for features handling update user information. Right now user can only update the password.
-threads
+**Angular/src/app/threads**
 Responsible for all features regarding threads.
-**Display list of threads**
 - ``thread-list.component`` Responsible for features handling display list of threads.
 - ``thread-details.component`` Responsible for features handling display single thread where the user can view and post comments.
 - ``thread-comment-form.component`` Responsible for features submitting comments.
