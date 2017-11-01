@@ -80,33 +80,36 @@ https://angular.io/guide/architecture
 The components are divided up into four areas:
 
 
-#### In more details
+#### Quick overview
 **Angular/src/app/header**
 - ``header.component``. Implements the menu.
 
-**Angular/src/app/footer**
-- ``footer.component``. The footer area but left empty in the current state of the application
-**Angular/src/app/login**
+**login**
 - Responsible for all features handle user
 - Login user
 - Register user
 - Recover password
 - Update user information
-**Angular/src/app/threads**
+
+**threads**
 - Responsible for all features regarding threads
 - Display list of threads
 - View thread
 - Comment on thread
 - Submit thread
 
+#### In more details
+
 **Angular/src/app/header**
 - the header area. Implements the menu.
 **Angular/src/app/footer**
 - the footer area but left empty in the current state of the application
+
 **Angular/src/app/login**
 - ``login.component`` Responsible for all features handling user login and register user. Handled in the same component with different forms.
 - ``user-reset-password.component`` Responsible for features handling user to recover password
 - ``user-update.component``  Responsible for features handling update user information. Right now user can only update the password.
+
 **Angular/src/app/threads**
 Responsible for all features regarding threads.
 - ``thread-list.component`` Responsible for features handling display list of threads.
