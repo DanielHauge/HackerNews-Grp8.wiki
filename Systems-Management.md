@@ -3,42 +3,29 @@ __**Note: Many examples here has been made with the assumption the reader has pe
 ## Accessing the systems
 This section is for accessing the pre-setup system, if you've setup the system on your own server, the accessing to that might be different.
 
-If you have not yet added the provided key to your system and don't know how to do it, please follow our guide: [[Add RSA Key to your SSH-Agent]] 
+If you have not yet added the provided key to your system and don't know how to do it, please follow our guide: 
 
 ##### Access the Hacker News Server
 open up a terminal that support SSH of your choice. (We use git bash for windows). Type in the following:
-```
-ssh root@165.227.151.217
-```
+
 
 ##### Access the MySQL Database Server
 open up a terminal that support SSH of your choice. (We use git bash for windows). Type in the following:
-```
-ssh root@46.101.103.163
-```
+
 When you are connected to the server then type in:
-```
-mysql -u root -p
-```
+
 This will prompt for a password, type the db root password which was provided. Credentials#?
 
 If you prefer to access the Database another way, you can. (we are using MySQL Workbench).
 Simply create a connection with the following:
-- Hostname: 46.101.103.163
-- Port: 3306
-- Username: Use the username which was provided.
-- Password: Use the password which was provided.
+
 
 
 ##### Access the RabbitMQ Server,
 open up a terminal that support SSH of your choice. (We use git bash for windows). Type in the following:
-```
-ssh root@138.197.186.82
-```
 
-If you want to access RabbitMQ from the browser, Open a browser of your choice. go to: [http://138.197.186.82:15672/](http://138.197.186.82:15672)
-- Username: Use the username which was provided.
-- Password: Use the password which was provided.
+
+If you want to access RabbitMQ from the browser, Open a browser of your choice. go to: 
 The current channels the systems are actively using is "HNPost" and "HNUser"
 ---
 
@@ -47,9 +34,7 @@ To check the status of one of the subsystem you can do the following:
 ##### MySQL database
 - Acces the Database server with ssh.
 - Type in the following:
-```
-systemctl status mysql.service
-```
+
 The output for up and running should be something like this:
 ```
  mysql.service - MySQL Community Server
