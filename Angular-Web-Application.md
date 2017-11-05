@@ -1,6 +1,6 @@
 # Angular Web Application
 
-The Web Application runs on http://165.227.151.217:8080 .
+The Web Application runs on http://165.227.151.217:8080 . (Sun 05 Nov: We are currently doing some maintenance. The website can't be reach)
 
 The Angular Web Application is built with Angular 4.
 In our GitHub repository, everything that resides in the folder Angular contains the Web Application.
