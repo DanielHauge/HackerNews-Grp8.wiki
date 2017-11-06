@@ -20,18 +20,18 @@ Document Owner: Group L
 | Group K | Operator & Maintainer |   |
 
 ##### Table of Contents
-1. Agreement Overview
-2. Goals & Objectives
-3. Stakeholders
-4. Periodic Review
-5. Service Agreement
->1.  Service Scope
->2. Customer Requirements
->3. Service Provider Requirements
->4. Service Assumptions
-6. Service Management
->1. Service Availability
->2. Service Requests
+1. [Agreement Overview](#1-agreement-overview)
+2. [Goals & Objectives](#2-goal--objectives)
+3. [Stakeholders](#3-stakeholders)
+4. [Periodic Review](#4-periodic-review)
+5. [Service Agreement](#5-service-agreement)
+>1. [Service Scope](#51-service-scope)
+>2. [Customer Requirements](#52-customer-requirements)
+>3. [Service Provider Requirements](#53-service-provider-requirements)
+>4. [Service Assumptions](#54-service-assumptions)
+6. [Service Management](#6-service-management)
+>1. [Service Availability](#61-service-availability)
+>2. [Service Requests](#62-service-requests)
 
 ## 1. Agreement Overview
 This Agreement represents a Service Level Agreement ("SLA" or "Agreement") between Group L and Group G for the provisioning of IT services required to support and sustain the product or service.
