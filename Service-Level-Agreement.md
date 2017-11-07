@@ -16,7 +16,7 @@ Document Owner: Group L
 
 | Approvers | Role | Signed | Approval Date
 | --------- | ---- | ------ | ---------
-| Group L | Developer & Service Provider | Yes |  6-1-2017
+| Group L | Developer & Service Provider | Yes |  6-11-2017
 | Group K | Operator & Maintainer |   |
 
 ##### Table of Contents
