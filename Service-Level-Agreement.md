@@ -91,8 +91,8 @@ Assumptions related to in-scope services and/or components include:
 Effective support of in-scope services is a result of maintaining consistent service levels. The following sections provide relevant details on service availability, monitoring of in-scope services and related components.
 #### 6.1 Service Availability
 Coverage parameters specific to the service(s) covered in this Agreement are as follows:
-- Metting Uptimes for Core API (+95% uptime)
-- Metting Uptimes for all systems (+90% uptime)
+- Meeting Uptimes for Core API (+95% uptime)
+- Meeting Uptimes for all systems (+90% uptime)
 - Email support: Monitored 12:00 to 20:00  Tuesday - Thursday
 - Emails received outside of available hours will be collected, however no action can be guaranteed until the next working day
 
