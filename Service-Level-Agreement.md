@@ -9,7 +9,7 @@ Document Owner: Group L
 ##### Version
 | Version | Date | Description | Author
 | ------- | ---- | ----------- | ------ 
-| 1.0     | 06-11-2017 | First Service Level Agreement | Daniel
+| 1.0     | 06-11-2017 | First Service Level Agreement | Kristian, Emmely ,Daniel
 
 ##### Approval
 (By signing below, all approvers agree to all terms and conditions outlined in this Agreement.)
