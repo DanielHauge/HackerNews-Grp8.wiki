@@ -50,5 +50,5 @@ logz.Info(r.Method+","+r.RequestURI+","+name+","+time.Since(start).String())
 ```
 or 
 ```go
-logz.Panicln(err.error())
+logz.Panicln(err.Error())
 ```
