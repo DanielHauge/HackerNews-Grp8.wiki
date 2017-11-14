@@ -63,13 +63,16 @@ logz.Panicln(err.Error())
 #### DOWNLOAD:
 
 ```curl -L -O https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-5.6.4-amd64.deb
-sudo dpkg -i filebeat-5.6.4-amd64.deb```
+sudo dpkg -i filebeat-5.6.4-amd64.deb
+```
 
 #### CONFIGUE 
 
-```nano etc/filebeat/filebeat.yml```
+```nano etc/filebeat/filebeat.yml
+```
 
-```###################### Filebeat Configuration Example #########################
+```
+###################### Filebeat Configuration Example #########################
 
 # This file is an example configuration file highlighting only the most common
 # options. The filebeat.full.yml file from the same directory contains all the
@@ -106,7 +109,8 @@ output.elasticsearch:
   #ssl.certificate: "/etc/pki/client/cert.pem"
 
   # Client Certificate Key
-  #ssl.key: "/etc/pki/client/cert.key"```
+  #ssl.key: "/etc/pki/client/cert.key"
+```
 
 
 
