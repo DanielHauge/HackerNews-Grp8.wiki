@@ -53,35 +53,6 @@ or
 logz.Panicln(err.Error())
 ```
 
-### Sending logs from C#
-We use a online library for system logging on our C# component, the system in question is syslognet from https://github.com/emertechie/SyslogNet   
-it has the potential of UDP or even encrypted TCP, but we mostly use it just for local logging and then send a log to our remote logging service with the following code
-```
-        public void LogIt()
-        {
-            var _syslogSender = new SyslogTcpSender("localhost", 514);
-            _syslogSender.Send(
-                new SyslogMessage(
-                    DateTime.Now,
-                    Facility.SecurityOrAuthorizationMessages1,
-                    Severity.Informational,
-                    Environment.MachineName,
-                    "Application Name",
-                    "Message Content"),
-                new SyslogRfc3164MessageSerializer());
-            _syslogSender = new SyslogTcpSender("ec2-18-216-94-144.us-east-2.compute.amazonaws.com", 5000);
-            _syslogSender.Send(
-                new SyslogMessage(
-                    DateTime.Now,
-                    Facility.SecurityOrAuthorizationMessages1,
-                    Severity.Informational,
-                    Environment.MachineName,
-                    "Application Name",
-                    "Message Content"),
-                new SyslogRfc3164MessageSerializer());
-        }
-```
-
 ## USE FILEBEAT TO SHIP SERVER LOGS:
 
 
