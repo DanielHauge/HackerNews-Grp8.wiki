@@ -113,7 +113,7 @@ output.elasticsearch:
 
 ```sudo /etc/init.d/filebeat start```
 
-# Logging the Frontend Client
+# Browser Client Logging with Rollbar
 
 [https://rollbar.com/emmely2008/Angular-Hacker-News-gr8/](https://rollbar.com/emmely2008/Angular-Hacker-News-gr8/)
 We use Rollbar -Full-stack error monitoring and analytics for developers, to monitor logs from the client browser. In this way, we catch errors that users encounter and fix them earlier.
