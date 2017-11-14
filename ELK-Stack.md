@@ -59,7 +59,7 @@ it has the potential of UDP or even encrypted TCP, but we mostly use it just for
 ```
         public void LogIt()
         {
-            var _syslogSender = new SyslogUdpSender("localhost", 514);
+            var _syslogSender = new SyslogTcpSender("localhost", 514);
             _syslogSender.Send(
                 new SyslogMessage(
                     DateTime.Now,
@@ -69,7 +69,7 @@ it has the potential of UDP or even encrypted TCP, but we mostly use it just for
                     "Application Name",
                     "Message Content"),
                 new SyslogRfc3164MessageSerializer());
-            _syslogSender = new SyslogUdpSender("ec2-18-216-94-144.us-east-2.compute.amazonaws.com", 5000);
+            _syslogSender = new SyslogTcpSender("ec2-18-216-94-144.us-east-2.compute.amazonaws.com", 5000);
             _syslogSender.Send(
                 new SyslogMessage(
                     DateTime.Now,
