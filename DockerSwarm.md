@@ -14,6 +14,22 @@ To create a virtualbox docker-machine type the following
 docker-machine create --driver virtualbox --engine-opt experimental --engine-opt metrics-addr=0.0.0.0:4999 vmname
 ```
 
+##### Adding excisting machine with docker-machine
+
+Type in the following
+```
+$ docker-machine create \
+> --driver generic \
+> --generic-ip-address=165.227.151.217 \
+> --generic-ssh-key ~/.ssh/id_rsa \
+> --generic-ssh-user root \
+> HackerNewsSite
+```
+If things aren't done automaticly you can force a regeneration of certs with:
+```
+docker-machine regenerate-certs hackerNewsSite
+```
+
 ##### Managing and Accesing.
 To list all docker-machines you have available, type in:
 ```
