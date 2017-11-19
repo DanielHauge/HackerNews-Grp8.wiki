@@ -30,6 +30,11 @@ If things aren't done automaticly you can force a regeneration of certs with:
 docker-machine regenerate-certs hackerNewsSite
 ```
 
+To upgrade a docker-machine do:
+```
+docker-machine upgrade vmname
+```
+
 ##### Managing and Accesing.
 To list all docker-machines you have available, type in:
 ```
@@ -116,4 +121,13 @@ docker service update --image danielhauge/gowebapi:latest servicename
 docker service scale servicename=6
 ```
 
-
+#### Advanced
+##### Configurations:
+If you want to have something like a configuration which should be shared inside the tasks of the service do the following:
+```
+docker config create promconfig prometheus.yml
+```
+Then use it as follows:
+```
+docker service create --name prometheus --config src=promconfig,target=/etc/prometheus/prometheus.yml -p 9090:9090 --network docker-monitoring prom/prometheus
+```
