@@ -131,3 +131,10 @@ Then use it as follows:
 ```
 docker service create --name prometheus --config src=promconfig,target=/etc/prometheus/prometheus.yml -p 9090:9090 --network docker-monitoring prom/prometheus
 ```
+
+##### Updating services
+To update allready estabilshed services or add additional options do the following:
+```
+docker service update --log-driver json-file Database-Insert
+```
+See all service update options here: [Here](https://docs.docker.com/engine/reference/commandline/service_update/)
