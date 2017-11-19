@@ -5,6 +5,8 @@ This is wiki will serve as documentation for the system. It contains user guides
 
 -----
 
+![](http://138.68.91.198/chart.svg)
+
 ### Where's should i look?
 If you are an operator, the Operations Documentation is the relevant section for you. Here is a brief breakdown of what's in the different documentations:
 #### Operators
